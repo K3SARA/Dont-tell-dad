@@ -1,0 +1,4 @@
+.netlify/
+.railway/
+node_modules/
+npm-debug.log*
